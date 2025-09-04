@@ -1,3 +1,4 @@
+//main.dart
 import 'package:flutter/material.dart';
 import 'package:hazard_alert_app_latest/openstreetmap.dart';
 
@@ -16,3 +17,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
